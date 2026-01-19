@@ -1,16 +1,66 @@
-## Hi there 👋
+# 👋 Hi, I'm Melvin Ramos
 
-<!--
-**MelRose11-R/MelRose11-R** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a **Junior RPA Developer** focused on designing and implementing reliable automation solutions using **UiPath**.  
+My work centers on **data processing, Excel automation, and process standardization**, following structured logic, clear validations, and professional documentation.
 
-Here are some ideas to get you started:
+This profile showcases automation projects built as **portfolio demonstrations**, using sample data and realistic business scenarios.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🧠 What I Do
+- Design end-to-end UiPath automations
+- Process and transform structured data using DataTables
+- Automate Excel-based workflows and reporting
+- Implement decision logic, validations, and exception handling
+- Document solutions with diagrams and technical explanations
+
+---
+
+## 🚀 Featured Projects
+
+### 🎟️ Voucher Order Automation
+Automates the processing of voucher orders received by email, including data extraction, validation, document generation, and automated email notifications.
+
+- 📂 Repository: `voucher-order-automation`
+- 🎥 Demo: https://youtu.be/DIGBhq4nsaA
+- 🛠️ UiPath, Excel Automation, Document Processing
+
+---
+
+### 📊 Data Processing and Reporting Automations
+A consolidated repository containing multiple UiPath automations focused on structured data processing and reporting.
+
+Included projects:
+- **Excel Data Consolidation**
+- **F1 Statistics Processing**
+- **Vegetables Production Cost Analysis**
+
+- 📂 Repository: `data-processing-automation`
+- 🎥 Excel Consolidation Demo: https://youtu.be/81-wj12C1WI  
+- 🎥 F1 Statistics Demo: https://youtu.be/KjQV0NfoBq4  
+- 🎥 Vegetables Cost Demo: https://youtu.be/16CoWNaepQk  
+
+---
+
+## 🛠️ Technologies
+- UiPath Studio
+- Excel Automation
+- DataTables
+- File System Automation
+- SQL
+- Git & GitHub
+
+---
+
+## 📄 Documentation & Demos
+Each project includes:
+- Well-structured UiPath workflows
+- Process diagrams (PDF / PNG)
+- Technical documentation
+- Video demonstrations
+
+---
+
+## 📫 Contact
+- 📧 Email: estebaramosalvarez1237@gmail.com  
+- 💼 LinkedIn: https://www.linkedin.com/in/melvin-ramos7/
