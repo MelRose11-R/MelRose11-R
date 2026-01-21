@@ -1,5 +1,7 @@
 # 👋 Hi, I'm Melvin Ramos
 
+>🚀 **Quick Start:** Looking for a summary? Visit my **[Quick Resume](https://melrose11-r.github.io/Resume/)** to watch my project demos or **download my Full CV**.
+
 I am a **Junior RPA Developer** focused on designing and implementing reliable automation solutions using **UiPath**.  
 My work centers on **data processing, Excel automation, and process standardization**, following structured logic, clear validations, and professional documentation.
 
